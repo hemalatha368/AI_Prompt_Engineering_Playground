@@ -1,0 +1,23 @@
+{
+    "few_shot": [
+        {
+            "input": "Explain gravity to a child.",
+            "output": "Gravity is the force that pulls things toward the Earth."
+        },
+        {
+            "input": "Explain photosynthesis simply.",
+            "output": "Plants use sunlight, water, and carbon dioxide to make their own food."
+        },
+        {
+            "input": "Explain artificial intelligence to a beginner.",
+            "output": "Artificial intelligence is technology that allows computers to perform tasks that normally require human intelligence."
+        }
+    ],
+
+    "zero_shot": [
+        {
+            "input": "Define machine learning.",
+            "output": "Machine learning is a branch of AI that allows computers to learn patterns from data."
+        }
+    ]
+}

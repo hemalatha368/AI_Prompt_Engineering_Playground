@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Prompt Engineering Playground</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AI Prompt Engineering Playground</h1>
+
+        <p>
+            Learn how to create better prompts using
+            prompt engineering techniques.
+        </p>
+
+        <h2>Anatomy of Great Prompts</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🎭 Role</h3>
+                <p>Tell the AI who it should act as.</p>
+            </div>
+
+            <div class="card">
+                <h3>🎯 Task</h3>
+                <p>Clearly describe what you want the AI to do.</p>
+            </div>
+
+            <div class="card">
+                <h3>📋 Format</h3>
+                <p>Specify how you want the answer.</p>
+            </div>
+
+            <div class="card">
+                <h3>💡 Examples</h3>
+                <p>Give examples to guide the AI.</p>
+            </div>
+
+        </div>
+
+        <h2>Advanced Prompting Techniques</h2>
+
+        <label for="technique">
+            Choose a technique:
+        </label>
+
+        <select id="technique">
+
+            <option value="zero_shot">
+                Zero-Shot
+            </option>
+
+            <option value="few_shot">
+                Few-Shot
+            </option>
+
+            <option value="self_consistency">
+                Self-Consistency
+            </option>
+
+            <option value="tree_of_thought">
+                Tree of Thought
+            </option>
+
+            <option value="react">
+                ReAct
+            </option>
+
+        </select>
+
+        <label for="userInput">
+            Enter your task:
+        </label>
+
+        <textarea
+            id="userInput"
+            placeholder="Example: Explain photosynthesis to a 10-year-old student..."
+        ></textarea>
+
+        <button onclick="generatePrompt()">
+            Generate Prompt
+        </button>
+
+        <div id="loading">
+            Generating...
+        </div>
+
+        <h2>Generated Prompt</h2>
+
+        <pre id="result"></pre>
+        <button onclick="copyPrompt()">
+            📋 Copy Prompt
+        </button> 
+        
+        <button onclick="clearAll()">
+            🗑️ Clear
+        </button>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
